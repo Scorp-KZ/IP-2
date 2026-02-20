@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Индивидуальный проект по JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+    <nav class="navbar">
+        <a href="#hero" class="logo">Power BI</a>
+        <ul class="nav-links">
+            <li><a href="#hero" class="active">Главная</a></li>
+            <li><a href="#advantages">Преимущества</a></li>
+            <li><a href="#features">Возможности</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+            <li><a href="#feedback">Обратная связь</a></li>
+        </ul>
+        <button id="feedback-btn" class="hidden-btn">Обратная связь</button>
+
+    </nav>
+
+
+
+    <section id="hero" class="hero-slider">
+        <div class="slide active" style="background-image: url('images/hero-1.jpg');">
+            <div class="overlay">
+                <h1>Добро пожаловать в Power BI</h1>
+                <p>Аналитика, которая меняет бизнес</p>
+                <a href="#advantages" class="cta-btn">Подробнее</a>
+            </div>
+        </div>
+
+        <div class="slide" style="background-image: url('images/hero-2.jpg');">
+            <div class="overlay">
+                <h1>Возможности Power BI</h1>
+                <p>Преобразуйте цифры в понятные графики</p>
+                <a href="#features" class="cta-btn">Подробнее</a>
+            </div>
+        </div>
+
+        <div class="slide" style="background-image: url('images/hero-3.jpeg');">
+            <div class="overlay">
+                <h1>Что мы предлагаем</h1>
+                <p>Мы автоматизируем Ваш учет</p>
+                <a href="#contacts" class="cta-btn">Подробнее</a>
+            </div>
+        </div>
+
+        <button class="nav-btn prev">‹</button>
+        <button class="nav-btn next">›</button>
+
+        <div class="indicators">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+
+
+    <section id="advantages" class="cards-section section">
+        <h2>Преимущества Power BI</h2>
+        <p class="section-intro">
+            Power BI помогает компаниям анализировать данные, визуализировать результаты и принимать решения быстрее.
+            Эта платформа объединяет аналитику, визуализацию и совместную работу в одном инструменте.
+        </p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Аналитика</h3>
+                <p>
+                    Получайте глубокие инсайты из ваших данных. Power BI позволяет выявлять скрытые закономерности,
+                    анализировать большие массивы информации и строить прогнозы, которые помогают принимать
+                    стратегические решения.
+                </p>
+                <button class="more-btn" data-modal="modal1">Подробнее</button>
+            </div>
+
+            <div class="card">
+                <h3>Визуализация</h3>
+                <p>
+                    Превращайте цифры в понятные графики и диаграммы.
+                    Power BI помогает создавать интерактивные визуализации,
+                    которые делают сложные данные доступными и легко воспринимаемыми.
+                    С помощью гибких инструментов вы можете настраивать дашборды под конкретные задачи.
+                </p>
+                <button class="more-btn" data-modal="modal2">Подробнее</button>
+            </div>
+
+            <div class="card">
+                <h3>Совместная работа</h3>
+                <p>
+                    Делитесь аналитикой с коллегами и принимайте решения вместе. Power BI обеспечивает
+                    удобные инструменты для совместного доступа к отчётам и дашбордам, позволяя командам
+                    работать над данными в едином пространстве.
+                </p>
+                <button class="more-btn" data-modal="modal3">Подробнее</button>
+            </div>
+        </div>
+
+        <p class="section-intro">
+            С Power BI вы избавитесь от рутинных задач по консолидации информации и
+            сможете визуализировать информацию в удобном и информативных дашбордах:
+        </p>
+
+
+        <div class="advantages-slider">
+            <div class="advantages-slides">
+                <div class="advantages-slide active">
+                    <img src="images/slide-1.png" alt="Слайд 1">
+                </div>
+                <div class="advantages-slide">
+                    <img src="images/slide-2.jpg" alt="Слайд 2">
+                </div>
+                <div class="advantages-slide">
+                    <img src="images/slide-3.jpg" alt="Слайд 3">
+                </div>
+            </div>
+            <button class="advantages-prev">&#10094;</button>
+            <button class="advantages-next">&#10095;</button>
+        </div>
+
+
+    </section>
+    <div id="modal1" class="modal hidden">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Аналитика</h2>
+            <p>
+                Power BI позволяет анализировать данные в реальном времени и находить ключевые закономерности.
+                С его помощью можно работать с большими массивами информации, выявлять скрытые тренды и строить
+                прогнозы, которые помогают принимать стратегические решения. Платформа интегрируется с различными
+                источниками данных, обеспечивая целостное представление о бизнес‑процессах. Благодаря гибким
+                инструментам аналитики пользователи получают возможность быстро находить ответы на важные вопросы,
+                оптимизировать процессы и открывать новые точки роста для компании.
+            </p>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal hidden">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Визуализация</h2>
+            <p>
+                Создавайте красивые графики и диаграммы, которые легко воспринимаются и помогают принимать
+                решения. Power BI предоставляет широкий набор инструментов для визуализации данных, позволяя
+                превращать сухие цифры в наглядные и интерактивные дашборды. Вы можете выбирать из множества
+                типов диаграмм, настраивать их под конкретные задачи и комбинировать разные источники информации
+                в одном отчёте. Интерактивные элементы позволяют пользователям самостоятельно исследовать данные,
+                фильтровать показатели и находить нужные детали. Благодаря этому визуализации становятся не просто
+                картинками, а полноценным инструментом анализа, который помогает быстрее понять ситуацию и донести
+                ключевые идеи до команды или руководства.
+            </p>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal hidden">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Совместная работа</h2>
+            <p>
+                Делитесь отчётами и дашбордами с командой, чтобы работать вместе над улучшением бизнеса.
+                Power BI предоставляет удобные возможности для совместного доступа к аналитике, позволяя
+                сотрудникам просматривать актуальные данные в реальном времени и принимать решения на основе
+                общей информации. Вы можете публиковать отчёты онлайн, назначать права доступа для разных
+                участников и организовывать совместное редактирование материалов. Такая интеграция облегчает
+                коммуникацию внутри компании, ускоряет процесс обсуждения ключевых показателей и помогает
+                командам действовать согласованно. Благодаря этому совместная работа становится более прозрачной,
+                а решения принимаются быстрее и эффективнее, что напрямую влияет на рост и развитие бизнеса.
+            </p>
+        </div>
+    </div>
+
+
+
+    <section id="features" class="features-section section">
+        <div class="container">
+            <h2>Возможности Power BI</h2>
+
+            <div class="accordion" id="accordion">
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Аналитика данных</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Объединение данных из разных источников (Excel, базы данных, облачные сервисы).</li>
+                            <li>Интерактивные визуализации для поиска закономерностей и трендов.</li>
+                            <li>Прогнозирование будущих показателей с помощью встроенных алгоритмов.</li>
+                            <li>Использование DAX‑формул и моделей для глубокой аналитики.</li>
+                            <li>Совместная работа и публикация отчётов через панель мониторинга и мобильные приложения.</li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Визуализация</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Создание интерактивных графиков, диаграмм и дашбордов.</li>
+                            <li>Широкий выбор визуальных элементов: карты, KPI‑карточки, матрицы, линейные и круговые диаграммы.</li>
+                            <li>Настройка дизайна и форматирования для соответствия корпоративному стилю.</li>
+                            <li>Возможность фильтрации и детализации данных прямо в отчётах.</li>
+                            <li>Адаптация визуализаций для мобильных устройств и публикация в облаке.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Совместная работа</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Обмен отчётами и дашбордами внутри организации и с внешними партнёрами.</li>
+                            <li>Совместное редактирование и комментирование отчётов в режиме реального времени.</li>
+                            <li>Публикация аналитики в облаке Power BI Service для общего доступа.</li>
+                            <li>Настройка прав доступа и уровней безопасности для разных групп пользователей.</li>
+                            <li>Интеграция с Microsoft Teams и другими инструментами для обсуждения и принятия решений.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Интеграция</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Подключение к множеству источников данных: Excel, SQL Server, Azure, Google Analytics и другие.</li>
+                            <li>Интеграция с продуктами Microsoft 365 (Excel, Teams, SharePoint) для удобной работы в экосистеме.</li>
+                            <li>Использование API и коннекторов для подключения к сторонним сервисам и платформам.</li>
+                            <li>Автоматическое обновление данных и синхронизация отчётов в реальном времени.</li>
+                            <li>Возможность встраивания дашбордов и отчётов в веб‑приложения и корпоративные порталы.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="add-feature">
+                <h2>А ещё какие возможности знаешь?</h2>
+                <input type="text" id="newFeature" placeholder="Введите название возможности">
+                <input type="text" id="newDescription" placeholder="Введите описание возможности">
+                <button id="addFeatureBtn">Добавить</button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <div id="editModal" class="edit-modal hidden">
+        <div class="edit-modal-content">
+            <span class="edit-close">&times;</span>
+            <h3>Редактировать возможность</h3>
+            <label for="editTitle">Название:</label>
+            <input type="text" id="editTitle">
+            <label for="editDesc">Описание:</label>
+            <textarea id="editDesc"></textarea>
+            <button id="saveEditBtn">Сохранить</button>
+        </div>
+    </div>
+
+    <div id="deleteModal" class="delete-modal hidden">
+        <div class="delete-modal-content">
+            <span class="delete-close">&times;</span>
+            <h3>Удаление пункта</h3>
+            <p>А вы уверены, что хотите удалить этот пункт?</p>
+            <div class="delete-actions">
+                <button id="confirmDeleteBtn">Да, удалить</button>
+                <button id="cancelDeleteBtn">Отмена</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <section id="about" class="about-section section">
+        <div class="container">
+            <h2>О нас</h2>
+            <p class="about-intro">
+                Мы работаем на рынке аналитики уже более 5 лет и делаем такие интерактивные дашборды
+            </p>
+            <div class="about-video">
+                <video autoplay muted loop playsinline>
+                    <source src="videos/video.webm" type="video/webm">
+                    Ваш браузер не поддерживает видео в формате WEBM.
+                </video>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="contacts" class="contacts-section section">
+        <div class="container">
+            <h2>Контакты</h2>
+            <p class="contacts-intro">
+                Мы всегда открыты для сотрудничества и готовы ответить на ваши вопросы.
+                Здесь вы найдёте нашу юридическую информацию и расположение на карте.
+            </p>
+
+            <div class="contacts-columns">
+                <div class="contacts-info">
+                    <h3>Юридическая информация:</h3>
+                    <p><strong>Наименование:</strong> ТОО «Project AlphaEdu»</p>
+                    <p><strong>Адрес:</strong> г. Астана, ул. Хусейн бен Талал, 21/1</p>
+                    <p><strong>БИН:</strong> 111111111111</p>
+
+                    <h3>Контакты:</h3>
+                    <p><strong>Тел:</strong> +7-777-777-77-77</p>
+
+                    <h3>Мы в социальных сетях:</h3>
+                    <div class="social-list">
+                        <a class="social-item linkedin" href="https://www.linkedin.com/company/alpha-edu" target="_blank">
+                            <img src="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACEAAAAhCAYAAABX5MJvAAAACXBIWXMAAAsTAAALEwEAmpw
+                                 YAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAFCSURBVHgB7ZfhUcMwDIWVXv/TDdoRMkLYoEwAjMAEhQmACRo2gAma
+                                 DcoGMROQDcwTJ98ZH1KgZ8wff3evvVhK/eyqVkMEvPctdIDeRXtoQ6XgyWTilBFaUQlkBzQeqATeZqQCLKDJiFuxrCZejfg
+                                 TlUAKc/zXwoyM9NBRdFvUQEVo+EU7HZumcemYkjshd4py+Ku8hFqI8zn2Bg2sODfccGWcE22Su9USw+TQvZ85e6Bd/
+                                 LlLcaqxmrmmZPUHWb3FBuLC552+44EF5WP/AwMxbKTLbWJLv2eX28QpdFzof2Gihy6gc+gacjP53ZLycoNi+9L+
+                                 sdJnvB1J/wFk3QmXGmDkTHg07lvnNGF13MGIZS1MZ8SmUiZOppoIVBOBaiJQTQSqiQC3cm61ayXukmt+ZOyV3EEZ//
+                                 zXjpbOnfTsm/DLB4tNRey8tuEFAAAAAElFTkSuQmCC" alt="LinkedIn">
+                        </a>
+                        <a class="social-item instagram" href="https://www.instagram.com/alphaedu.kz/" target="_blank">
+                            <img src="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAACXBIWXMAAAsTAAALEwEAmpw
+                                 YAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAIHSURBVHgBtVaNdYIwED76HIAR0gmqG9ANdALpBNoJdAN1AnGCugFs
+                                 QJ0ANtAN0ks59AOFRMDvve/l77jLXS5HPGqA1lpxEzAVdcOvoed5uZM0GwyYsR4OKXNuM7rRr8MGbXlolJulDC/Mg4QroW5Qz
+                                 JCJ3m459N/oaVgLjaKBYHSJzhIBLuKCop5gHT5zwRyD8bPoj3FHJfY0AFhPVveQ2y06N+K5MXxzcFDqczOl2zV7dG0U9I3+
+                                 RORKBEbR2iXMEplYN2Nffg86M5jDyK6dDJuzgjNqQ6blXBs2fjX8RhbIZn6YvkwlzBnznTlhfjFzWTOysXZJUJvHPBdVQu
+                                 SmJ37kgHOoa8IZ2Z2IQd5vM2wLNZ7XmuzYQX/aJviM4RPZgVdGUQ/DiIuDjE+OsBnOof9BdmCEUuph+Aj9Jdmxgv6ps2
+                                 Eugya8iQwDzsZVk6wu6rySYWR9eTjcY/yzlNVprotqZtZCXf27ZS16rtdpRBaYnbPgJxXVSwmjBnEToZnLO8spq1mRuSbGeNvf
+                                 K2FORNYK43EO44AavBEvQimbY7plsJk/Sj60QUE/rcd+Sy+CrtZ8VU7GMnHWA763wCg6l+JCgAtDGtf3j73/Go7PWxPmBXw
+                                 TUZFMOXVDQEUemOdtWUp3nAvLR7vDB9nQaM8ffV8Q+iLW+JYWeC0bUFS9Ns8iZyZNxeQPksj8u6LTl+cAAAAASUVORK5CYII=" alt="Instagram">
+                        </a>
+                        <a class="social-item telegram" href="https://t.me/alphaedukz" target="_blank">
+                            <img src="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAAB0AAAAYCAYAAAAGXva8AAAACXBIWXMAAAsTAAALEwEAmpw
+                                 YAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAE9SURBVHgBvZUNccMwDIWVIhiEMlggeAg2BhuDdgicMSiEDcHGwBAGoRm
+                                 CdAhe5bPdJm1+ZDXpd6dLerX8LEWSC7oDAAw/HtkORVF80VKwUMlm2Rp0KWlOeMMHthc2h2EMzUEUsz1R9bGmW/CnnojqCtIQo9qw/
+                                 SKfvUbMYjyF/r9qJHonFZOm0K9ZI1Tt0MF2U1FthGJeYBv9xgSR1mlS2MYhVqNA0GMuU/gNOafoMgQ9ZXKwyMOh1Wv8/ir0a5LPiu2f
+                                 ZBzY3nl2PrHVSZAfn0L/uvMLoereMFLquJgkigz9DB4H5/lZRTM9ayzyqUgLQkY0PKc9VpSP9mr6Iy0x/Q55NDQHvNEWGUOE5gKh6p1At
+                                 DNzNd/0hO9X37f8+jGxtKYliFHvByI1tCQIvd0m7+K+QdhHvUO4RK5a7AhdmpkHTUFqUQAAAABJRU5ErkJggg==" alt="Telegram">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contacts-map">
+                    <h3>Мы на карте</h3>
+                    <iframe src="https://yandex.ru/map-widget/v1/?ll=71.398315%2C51.085483&z=17&pt=71.398315,51.085483,pm2rdm"
+                            width="100%" height="400" frameborder="0">
+                    </iframe>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="feedback">
+        <div class="feedback-card">
+            <h2>Форма обратной связи</h2>
+            <form id="feedback-form" novalidate>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Введите email">
+                    <span id="email-error" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" placeholder="Введите телефон">
+                    <span id="phone-error" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Введите сообщение"></textarea>
+                    <span id="message-error" class="error-message"></span>
+                </div>
+                <button type="submit">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+
+    <div id="successModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Спасибо!</h3>
+            <p>Форма успешно отправлена. Мы скоро с вами свяжемся.</p>
+        </div>
+    </div>
+
+
+    <footer id="main-footer">
+        <div class="footer-container">
+            <p>&copy; Индивидуальный проект №2. Все права защищены 2026</p>
+            <nav class="footer-nav">
+                <a href="#advantages">Преимущества</a>
+                <a href="#features">Возможности</a>
+                <a href="#about">О нас</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
